@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>スパイスカレー専門オンラインスクール | 公式LINE無料登録で特典プレゼント</title>
+  <meta name="description" content="レシピ本を卒業したい方へ。スパイスの役割とロジックが自宅で学べるオンラインスクール。無料LINE登録で『失敗しないスパイスカレーの方程式』をプレゼント！">
+
+  <!-- OGP -->
+  <meta property="og:title" content="スパイスカレー専門オンラインスクール | 公式LINE">
+  <meta property="og:description" content="「レシピ本を見ないと作れない」を卒業する。スパイスのロジックが自宅で学べるオンラインスクール。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://picsum.photos/seed/ogp/1200/630"><!-- ★ 本番時は実際の絶対URLに変更 -->
+
+  <!-- ============================================================
+       Google Analytics GA4
+       ▼ G-XXXXXXXXXX を実際の計測IDに変更してください
+  =============================================================== -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+
+  <!-- ============================================================
+       Meta Pixel
+       ▼ YOUR_PIXEL_ID を実際のPixel IDに変更してください
+  =============================================================== -->
+  <!--
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
+  -->
+
+  <!-- ============================================================
+       Google Ads Conversion Tag
+       ▼ AW-XXXXXXXXXX/YYYYYY を実際のタグに変更してください
+  =============================================================== -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
+  <script>
+    gtag('config', 'AW-XXXXXXXXXX');
+  </script>
+  -->
+
+  <style>
+    /* ==============================
+       CSS Variables / Design Tokens
+    ================================ */
+    :root {
+      --saffron:       #F4A922;
+      --saffron-light: #FFC845;
+      --brown-dark:    #3D1A00;
+      --brown-mid:     #7B3F00;
+      --brown-light:   #A0522D;
+      --cream:         #FFF8E7;
+      --cream-dark:    #F5E8C8;
+      --white:         #FFFFFF;
+      --text-dark:     #2C1500;
+      --text-mid:      #5C3317;
+      --line-green:    #00B900;
+      --accent-orange: #FF6B35;
+      --radius:        12px;
+      --shadow:        0 4px 20px rgba(61, 26, 0, 0.12);
+      --font:          'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN',
+                       'Hiragino Sans', Meiryo, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font);
+      background: var(--cream);
+      color: var(--text-dark);
+      line-height: 1.7;
+      font-size: 16px;
+      padding-bottom: 76px; /* space for sticky bar */
+    }
+
+    /* ==============================
+       Sticky CTA Bar (mobile)
+    ================================ */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 999;
+      background: var(--brown-dark);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.35);
+    }
+
+    /* ==============================
+       CTA Button
+    ================================ */
+    .btn-line {
+      display: inline-block;
+      background: var(--line-green);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 800;
+      padding: 15px 24px;
+      border-radius: 50px;
+      text-decoration: none;
+      text-align: center;
+      width: 100%;
+      max-width: 440px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 16px rgba(0,185,0,0.45);
+      letter-spacing: 0.02em;
+      line-height: 1.3;
+    }
+    .btn-line:hover, .btn-line:active {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(0,185,0,0.5);
+    }
+    .btn-line .btn-note {
+      display: block;
+      font-size: 11px;
+      font-weight: 400;
+      opacity: 0.85;
+      margin-top: 3px;
+    }
+    .sticky-bar .btn-line {
+      font-size: 14px;
+      padding: 11px 20px;
+      max-width: 480px;
+    }
+
+    /* ==============================
+       Section Commons
+    ================================ */
+    section { padding: 60px 20px; }
+    .inner { max-width: 640px; margin: 0 auto; }
+
+    .sec-tag {
+      display: inline-block;
+      background: var(--saffron);
+      color: var(--brown-dark);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 14px;
+      border-radius: 4px;
+      letter-spacing: 0.12em;
+      margin-bottom: 14px;
+    }
+
+    .sec-title {
+      font-size: 24px;
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 32px;
+    }
+    .sec-title .accent { color: var(--saffron); }
+
+    /* ==============================
+       ① Hero / First View
+    ================================ */
+    .hero {
+      background: linear-gradient(160deg, #3D1A00 0%, #7B3F00 45%, #A0522D 80%, #C45C00 100%);
+      color: #fff;
+      padding: 0;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* --- Hero visual area (swap <img> in here) --- */
+    .hero-visual {
+      width: 100%;
+      height: 260px;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #FF6B35 0%, #F4A922 40%, #8B4513 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 90px;
+    }
+    .hero-visual img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-visual::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 100px;
+      background: linear-gradient(to bottom, transparent, #3D1A00);
+    }
+
+    .hero-badge {
+      position: absolute;
+      top: 14px; right: 14px;
+      background: var(--accent-orange);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 50px;
+      z-index: 2;
+      animation: badge-pulse 2.4s ease-in-out infinite;
+    }
+    @keyframes badge-pulse {
+      0%, 100% { transform: scale(1); }
+      50%       { transform: scale(1.07); }
+    }
+
+    .hero-body {
+      padding: 24px 20px 44px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero-eyebrow {
+      font-size: 11px;
+      color: rgba(255,255,255,0.6);
+      letter-spacing: 0.1em;
+      margin-bottom: 14px;
+    }
+
+    .hero-copy {
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1.3;
+      margin-bottom: 18px;
+      letter-spacing: -0.01em;
+    }
+    .hero-copy .hl {
+      color: var(--saffron-light);
+      border-bottom: 3px solid var(--saffron);
+    }
+
+    .hero-sub {
+      font-size: 14px;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.8;
+      margin-bottom: 26px;
+    }
+
+    .hero-offer-box {
+      background: rgba(244,169,34,0.12);
+      border: 1px solid rgba(244,169,34,0.45);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 28px;
+    }
+    .hero-offer-badge {
+      display: inline-block;
+      background: var(--accent-orange);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+      letter-spacing: 0.05em;
+    }
+    .hero-offer-text {
+      font-size: 14px;
+      color: var(--saffron-light);
+      font-weight: 700;
+      line-height: 1.6;
+    }
+
+    /* ==============================
+       ② Empathy
+    ================================ */
+    .empathy { background: var(--cream-dark); }
+
+    .pain-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+
+    .pain-item {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 18px 20px 18px 56px;
+      position: relative;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-mid);
+      box-shadow: var(--shadow);
+    }
+    .pain-item::before {
+      content: attr(data-emoji);
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 26px;
+    }
+
+    .empathy-close {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--brown-mid);
+      line-height: 1.7;
+    }
+    .empathy-close strong { color: var(--accent-orange); }
+
+    /* ==============================
+       ③ Cause
+    ================================ */
+    .cause {
+      background: var(--brown-dark);
+      color: #fff;
+    }
+    .cause .sec-title { color: #fff; }
+    .cause .sec-tag {
+      background: rgba(255,255,255,0.12);
+      color: var(--saffron-light);
+    }
+
+    .cause-text-box {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      margin-bottom: 22px;
+      text-align: center;
+      font-size: 15px;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.82);
+    }
+
+    .cause-highlight {
+      background: linear-gradient(135deg, var(--saffron), var(--accent-orange));
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      text-align: center;
+    }
+    .cause-highlight p {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--brown-dark);
+      line-height: 1.65;
+    }
+    .cause-highlight .lg { font-size: 21px; display: block; margin-bottom: 8px; }
+
+    /* ==============================
+       Mid-page CTA
+    ================================ */
+    .cta-mid {
+      background: linear-gradient(135deg, #FFF3D0, #FFE599);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .cta-mid h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--brown-dark);
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+    .cta-mid p {
+      font-size: 13px;
+      color: var(--text-mid);
+      margin-bottom: 22px;
+    }
+
+    /* ==============================
+       ④ Solution
+    ================================ */
+    .solution { background: #fff; }
+
+    .flow-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+    .flow-pill {
+      flex: 1;
+      background: var(--cream-dark);
+      border-radius: 10px;
+      padding: 14px 10px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--brown-dark);
+      min-width: 80px;
+    }
+    .flow-pill.active {
+      background: linear-gradient(135deg, var(--saffron), var(--accent-orange));
+      color: #fff;
+      font-size: 14px;
+    }
+    .flow-arrow { font-size: 20px; color: var(--saffron); }
+
+    .solution-desc {
+      font-size: 15px;
+      line-height: 1.9;
+      color: var(--text-mid);
+      margin-bottom: 22px;
+    }
+
+    .solution-result {
+      background: linear-gradient(135deg, var(--cream-dark), #FFE8A0);
+      border-left: 5px solid var(--saffron);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 20px 20px 20px 22px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--brown-dark);
+      line-height: 1.7;
+    }
+
+    /* ==============================
+       ⑤ Bonus
+    ================================ */
+    .bonus {
+      background: linear-gradient(160deg, var(--brown-dark) 0%, var(--brown-mid) 100%);
+      color: #fff;
+    }
+    .bonus .sec-title { color: #fff; }
+    .bonus .sec-tag {
+      background: var(--accent-orange);
+      color: #fff;
+    }
+
+    .bonus-cards { display: flex; flex-direction: column; gap: 22px; }
+
+    .bonus-card {
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+    }
+
+    .bonus-thumb {
+      background: linear-gradient(135deg, var(--saffron), var(--accent-orange));
+      height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 64px;
+      position: relative;
+    }
+    .bonus-thumb { overflow: hidden; }
+    .bonus-thumb img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .bonus-num {
+      position: absolute;
+      top: 12px; left: 12px;
+      background: var(--brown-dark);
+      color: var(--saffron-light);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 50px;
+    }
+
+    .bonus-body { padding: 20px; }
+    .bonus-type {
+      display: inline-block;
+      background: var(--cream-dark);
+      color: var(--brown-mid);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 12px;
+      border-radius: 50px;
+      margin-bottom: 10px;
+    }
+    .bonus-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--brown-dark);
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+    .bonus-desc {
+      font-size: 13px;
+      color: var(--text-mid);
+      line-height: 1.7;
+    }
+
+    /* ==============================
+       ⑥ School Features
+    ================================ */
+    .school { background: var(--cream); }
+
+    .features { display: flex; flex-direction: column; gap: 18px; }
+
+    .feat-item {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      box-shadow: var(--shadow);
+    }
+    .feat-icon {
+      width: 50px; height: 50px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--saffron), var(--accent-orange));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      flex-shrink: 0;
+    }
+    .feat-text h3 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--brown-dark);
+      margin-bottom: 5px;
+    }
+    .feat-text p { font-size: 13px; color: var(--text-mid); line-height: 1.7; }
+
+    /* ==============================
+       ⑦ Testimonials
+    ================================ */
+    .testimonials { background: var(--cream-dark); }
+
+    .t-cards { display: flex; flex-direction: column; gap: 22px; }
+
+    .t-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+    .t-card::before {
+      content: '\201C';
+      position: absolute;
+      top: 8px; left: 14px;
+      font-size: 70px;
+      font-family: serif;
+      color: var(--saffron);
+      opacity: 0.25;
+      line-height: 1;
+    }
+
+    .t-stars { font-size: 18px; color: var(--saffron); margin-bottom: 10px; }
+
+    .ba-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--cream-dark);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 14px;
+      font-size: 12px;
+    }
+    .ba-box { flex: 1; text-align: center; }
+    .ba-label {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 5px;
+    }
+    .ba-before .ba-label { background: #ccc; color: #fff; }
+    .ba-after  .ba-label { background: var(--saffron); color: var(--brown-dark); }
+    .ba-before .ba-text  { font-size: 12px; color: #888; }
+    .ba-after  .ba-text  { font-size: 12px; color: var(--brown-mid); font-weight: 700; }
+    .ba-arr { color: var(--saffron); font-size: 22px; }
+
+    .t-body {
+      font-size: 15px;
+      line-height: 1.8;
+      color: var(--text-dark);
+      margin-bottom: 16px;
+    }
+
+    .t-author { display: flex; align-items: center; gap: 12px; }
+    .t-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--saffron), var(--accent-orange));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .t-name { font-size: 14px; font-weight: 700; color: var(--brown-dark); }
+    .t-info { font-size: 12px; color: #999; }
+
+    /* ==============================
+       ⑧ Instructor
+    ================================ */
+    .instructor { background: #fff; }
+
+    .inst-card {
+      background: var(--cream-dark);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .inst-photo {
+      width: 100%;
+      height: 240px;
+      background: linear-gradient(160deg, var(--brown-mid), var(--brown-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 80px;
+      position: relative;
+    }
+    .inst-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .inst-photo-note {
+      position: absolute;
+      bottom: 12px; left: 12px;
+      font-size: 10px;
+      color: rgba(255,255,255,0.45);
+    }
+
+    .inst-body { padding: 24px 20px; }
+    .inst-name { font-size: 22px; font-weight: 900; color: var(--brown-dark); margin-bottom: 4px; }
+    .inst-role { font-size: 13px; color: var(--brown-light); font-weight: 600; margin-bottom: 16px; }
+    .inst-bio {
+      font-size: 14px;
+      line-height: 1.9;
+      color: var(--text-mid);
+      margin-bottom: 20px;
+    }
+
+    .inst-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .inst-list li {
+      font-size: 13px;
+      color: var(--text-mid);
+      padding-left: 22px;
+      position: relative;
+    }
+    .inst-list li::before { content: '✓'; position: absolute; left: 0; color: var(--saffron); font-weight: 700; }
+
+    /* ==============================
+       ⑨ FAQ
+    ================================ */
+    .faq { background: var(--cream-dark); }
+
+    .faq-list { display: flex; flex-direction: column; gap: 12px; }
+
+    .faq-item {
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(61,26,0,0.07);
+    }
+
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 18px 48px 18px 54px;
+      text-align: left;
+      font-family: var(--font);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--brown-dark);
+      line-height: 1.5;
+      position: relative;
+    }
+    .faq-q::before {
+      content: 'Q';
+      position: absolute;
+      left: 16px; top: 50%;
+      transform: translateY(-50%);
+      width: 26px; height: 26px;
+      background: var(--saffron);
+      color: var(--brown-dark);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 900;
+    }
+    .faq-q .faq-toggle {
+      position: absolute;
+      right: 16px; top: 50%;
+      transform: translateY(-50%);
+      font-size: 26px;
+      color: var(--saffron);
+      font-weight: 300;
+      transition: transform 0.3s;
+      line-height: 1;
+    }
+    .faq-item.open .faq-toggle { transform: translateY(-50%) rotate(45deg); }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+    .faq-item.open .faq-a { max-height: 280px; }
+
+    .faq-a-inner {
+      padding: 14px 20px 20px 54px;
+      font-size: 14px;
+      color: var(--text-mid);
+      line-height: 1.85;
+      border-top: 1px solid var(--cream-dark);
+    }
+    .faq-a-inner::before { content: 'A. '; color: var(--accent-orange); font-weight: 700; }
+
+    /* ==============================
+       ⑩ Final CTA + Footer
+    ================================ */
+    .final-cta {
+      background: linear-gradient(160deg, var(--brown-dark) 0%, #1A0800 100%);
+      color: #fff;
+      text-align: center;
+      padding: 64px 20px 48px;
+    }
+
+    .final-pre { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 16px; letter-spacing: 0.08em; }
+
+    .final-h2 {
+      font-size: 26px;
+      font-weight: 900;
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+    .final-h2 .accent { color: var(--saffron-light); }
+
+    .final-sub {
+      font-size: 14px;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.8;
+      margin-bottom: 32px;
+    }
+
+    .final-gift-box {
+      background: rgba(244,169,34,0.1);
+      border: 1px solid rgba(244,169,34,0.3);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 28px;
+      text-align: left;
+    }
+    .final-gift-box h4 { font-size: 13px; color: var(--saffron-light); margin-bottom: 12px; }
+    .final-gift-box ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .final-gift-box li {
+      font-size: 13px;
+      color: rgba(255,255,255,0.82);
+      padding-left: 26px;
+      position: relative;
+      line-height: 1.6;
+    }
+    .final-gift-box li::before { content: '🎁'; position: absolute; left: 0; }
+
+    .final-note {
+      font-size: 11px;
+      color: rgba(255,255,255,0.35);
+      margin-top: 16px;
+      line-height: 1.8;
+    }
+
+    footer {
+      background: #0D0500;
+      color: rgba(255,255,255,0.38);
+      padding: 28px 20px;
+      text-align: center;
+      font-size: 11px;
+      line-height: 2;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    footer a { color: rgba(255,255,255,0.48); text-decoration: underline; }
+
+    /* ==============================
+       Scroll-reveal helper
+    ================================ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==============================
+       Responsive — desktop
+    ================================ */
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .sticky-bar { display: none; }
+      .hero-visual { height: 380px; }
+      .hero-copy { font-size: 40px; }
+      .sec-title { font-size: 30px; }
+      section { padding: 80px 20px; }
+      .bonus-cards { flex-direction: row; }
+      .bonus-card { flex: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     STICKY CTA BAR
+============================================================ -->
+<div class="sticky-bar">
+  <a href="LINE_REGISTRATION_URL_HERE" class="btn-line" id="sticky-btn">
+    🟢 無料でLINE登録して特典を受け取る
+    <span class="btn-note">登録無料 ｜ いつでもブロックOK ｜ 勧誘なし</span>
+  </a>
+</div>
+
+<!-- ============================================================
+     ① HERO / FIRST VIEW
+============================================================ -->
+<section class="hero">
+  <div class="hero-visual">
+    <img src="https://picsum.photos/seed/curry/800/500" alt="スパイスカレー">
+    <div class="hero-badge">🎁 期間限定 無料特典あり</div>
+  </div>
+
+  <div class="hero-body">
+    <p class="hero-eyebrow">スパイスカレー専門オンラインスクール ／ 公式LINE</p>
+
+    <h1 class="hero-copy">
+      「<span class="hl">レシピ本を見ないと作れない</span>」を、卒業する。
+    </h1>
+
+    <p class="hero-sub">
+      スパイスの役割とロジックが自宅で学べる、<br>
+      オンラインスクール公式LINE。<br>
+      感覚ではなく「理論」で、本格カレーを。
+    </p>
+
+    <div class="hero-offer-box">
+      <span class="hero-offer-badge">🎁 期間限定プレゼント</span>
+      <p class="hero-offer-text">
+        登録者全員に<br>
+        『失敗しないスパイスカレーの方程式』<br>
+        無料プレゼント中！
+      </p>
+    </div>
+
+    <a href="LINE_REGISTRATION_URL_HERE" class="btn-line">
+      🟢 無料でLINE登録して特典を受け取る
+      <span class="btn-note">登録無料 ｜ いつでもブロックOK</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============================================================
+     ② EMPATHY — ユーザーへの共感
+============================================================ -->
+<section class="empathy">
+  <div class="inner">
+    <span class="sec-tag">共感</span>
+    <h2 class="sec-title">こんな<span class="accent">悩み</span>、<br>ありませんか？</h2>
+
+    <ul class="pain-list">
+      <li class="pain-item reveal" data-emoji="😔">
+        レシピ通りに作れば美味しいけど、<br>
+        <strong>なぜそのスパイスを入れるのか</strong>わからない…
+      </li>
+      <li class="pain-item reveal" data-emoji="😅">
+        1回使っただけのスパイスが、<br>
+        <strong>キッチンの奥で眠っている</strong>…
+      </li>
+      <li class="pain-item reveal" data-emoji="😟">
+        毎回味がブレてしまい、<br>
+        <strong>自分の「正解の味」</strong>が定まらない…
+      </li>
+    </ul>
+
+    <p class="empathy-close reveal">
+      その悩み、<strong>レシピを「こなす」だけ</strong>では<br>
+      永遠に解決しません。<br>
+      必要なのは「<strong>理論</strong>」です。
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     ③ CAUSE — 原因の提示
+============================================================ -->
+<section class="cause">
+  <div class="inner">
+    <span class="sec-tag">なぜそうなるのか？</span>
+    <h2 class="sec-title">
+      世の中のレシピ本・動画は<br>
+      「手順」しか教えてくれない
+    </h2>
+
+    <div class="cause-text-box reveal">
+      「クミンを入れる」「コリアンダーを加える」<br>
+      でも、<strong>なぜ？ どんな役割？ 何と組み合わせる？</strong><br>
+      それを教えてくれる教材は、ほとんどありません。
+    </div>
+
+    <div class="cause-highlight reveal">
+      <p>
+        <span class="lg">本当に必要なのは</span>
+        レシピではなく<br>
+        <strong>「スパイスの掛け算のロジック（理論）」</strong><br>
+        を知ること。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MID-PAGE CTA (2nd placement)
+============================================================ -->
+<div class="cta-mid">
+  <h3>「理論」がわかれば、カレーが変わる。<br>まずは無料登録から。</h3>
+  <p>無料特典2点プレゼント中 ｜ いつでもブロックOK</p>
+  <a href="LINE_REGISTRATION_URL_HERE" class="btn-line" style="display:inline-block;">
+    🟢 無料でLINE登録して特典を受け取る
+  </a>
+</div>
+
+<!-- ============================================================
+     ④ SOLUTION — 解決策の提示
+============================================================ -->
+<section class="solution">
+  <div class="inner">
+    <span class="sec-tag">解決策</span>
+    <h2 class="sec-title">
+      <span class="accent">「感覚」ではなく「理論」</span>で<br>
+      カレーを作る。
+    </h2>
+
+    <div class="flow-row reveal">
+      <div class="flow-pill">レシピを<br>こなすだけ</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-pill active">スパイスの<br>ロジックを習得</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-pill">自由自在に<br>アレンジ</div>
+    </div>
+
+    <p class="solution-desc reveal">
+      当スクールでは、スパイスの「何が」「なぜ」「どう効く」のかを体系的に解説します。<br><br>
+      それぞれのスパイスが持つ役割（香り・色・辛み・風味）を理解することで、レシピなしでも、自分の感覚で美味しいカレーを作れるようになります。
+    </p>
+
+    <div class="solution-result reveal">
+      📌 ロジックがわかれば、冷蔵庫の余り物だけで、<br>
+      <strong>いつでもプロ級のオリジナルカレー</strong>が<br>
+      作れるようになります。
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ⑤ BONUS — 無料登録特典
+============================================================ -->
+<section class="bonus">
+  <div class="inner">
+    <span class="sec-tag">無料登録特典</span>
+    <h2 class="sec-title">
+      LINE登録だけで<br>
+      <span style="color:var(--saffron-light);">豪華2大特典</span>プレゼント！
+    </h2>
+
+    <div class="bonus-cards">
+      <!-- 特典① PDF -->
+      <div class="bonus-card reveal">
+        <div class="bonus-thumb">
+          <img src="https://picsum.photos/seed/pdf/400/320" alt="PDF特典 基本の3大スパイス活用帳">
+          <span class="bonus-num">特典①</span>
+        </div>
+        <div class="bonus-body">
+          <span class="bonus-type">PDFテキスト</span>
+          <h3 class="bonus-title">
+            『これだけあれば味が決まる！<br>
+            まず揃えるべき基本の<br>
+            3大スパイス活用帳』
+          </h3>
+          <p class="bonus-desc">
+            初心者が最初に揃えるべき3種のスパイスとその使い方・組み合わせ方を完全解説。これを読めばスパイス選びで迷わない！
+          </p>
+        </div>
+      </div>
+
+      <!-- 特典② 動画 -->
+      <div class="bonus-card reveal">
+        <div class="bonus-thumb">
+          <img src="https://picsum.photos/seed/video/400/320" alt="動画特典 味の立体感を作るロジック解説">
+          <span class="bonus-num">特典②</span>
+        </div>
+        <div class="bonus-body">
+          <span class="bonus-type">動画解説 15分</span>
+          <h3 class="bonus-title">
+            『なぜあなたのカレーは<br>
+            物足りないのか？<br>
+            「味の立体感」を作る引き算・<br>
+            足し算のロジック解説動画』
+          </h3>
+          <p class="bonus-desc">
+            「なんか薄い」「パンチがない」の原因と解決法をプロの視点でわかりやすく解説。15分で目から鱗が落ちます。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:36px;">
+      <a href="LINE_REGISTRATION_URL_HERE" class="btn-line" style="display:inline-block;">
+        🟢 今すぐ無料登録して特典を受け取る
+        <span class="btn-note">期間限定 ｜ 登録は完全無料</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ⑥ SCHOOL FEATURES — 本講座のチラ見せ
+============================================================ -->
+<section class="school">
+  <div class="inner">
+    <span class="sec-tag">スクール紹介</span>
+    <h2 class="sec-title">
+      本講座では、<br>こんなことが学べます
+    </h2>
+    <p style="text-align:center; font-size:13px; color:var(--text-mid); margin-top:-18px; margin-bottom:28px;">
+      ※LINE登録後にスクール詳細をご案内します
+    </p>
+
+    <div class="features">
+      <div class="feat-item reveal">
+        <div class="feat-icon">📱</div>
+        <div class="feat-text">
+          <h3>動画でいつでも、自分のペースで</h3>
+          <p>スマホ1台でOK。通勤中でも、週末のキッチンでも。何度でも見返せる講義動画で確実に身につきます。</p>
+        </div>
+      </div>
+      <div class="feat-item reveal">
+        <div class="feat-icon">👨‍🍳</div>
+        <div class="feat-text">
+          <h3>プロ講師によるオンライン個別添削</h3>
+          <p>作ったカレーの写真を送るだけ。「何が足りないか」「どう改善するか」をプロが具体的にアドバイス。</p>
+        </div>
+      </div>
+      <div class="feat-item reveal">
+        <div class="feat-icon">🫂</div>
+        <div class="feat-text">
+          <h3>カレー好きの仲間と繋がれるコミュニティ</h3>
+          <p>同じ「カレー沼」の仲間と情報交換・刺激し合える場所。一人の学習より、ずっと続けられます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ⑦ TESTIMONIALS — 受講生の声
+============================================================ -->
+<section class="testimonials">
+  <div class="inner">
+    <span class="sec-tag">受講生の声</span>
+    <h2 class="sec-title">
+      <span class="accent">ビフォーアフター</span><br>受講生の変化
+    </h2>
+
+    <div class="t-cards">
+      <!-- Voice 1 -->
+      <div class="t-card reveal">
+        <div class="t-stars">★★★★★</div>
+        <div class="ba-row">
+          <div class="ba-box ba-before">
+            <span class="ba-label">BEFORE</span>
+            <p class="ba-text">市販ルー頼り。<br>スパイスは<br>怖くて使えず</p>
+          </div>
+          <div class="ba-arr">→</div>
+          <div class="ba-box ba-after">
+            <span class="ba-label">AFTER</span>
+            <p class="ba-text">スパイス3つで<br>お店レベル！<br>家族大喜び</p>
+          </div>
+        </div>
+        <p class="t-body">
+          市販のルー卒業！スパイス3つだけでお店レベルのカレーが作れて家族が大喜びです。「なぜこのスパイスを使うのか」がわかったら、もう怖くなくなりました。
+        </p>
+        <div class="t-author">
+          <!-- ★ 要差し替え: 受講生写真 -->
+          <div class="t-avatar">👨</div>
+          <div>
+            <div class="t-name">T.K.さん</div>
+            <div class="t-info">30代男性 ／ 会社員</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voice 2 -->
+      <div class="t-card reveal">
+        <div class="t-stars">★★★★★</div>
+        <div class="ba-row">
+          <div class="ba-box ba-before">
+            <span class="ba-label">BEFORE</span>
+            <p class="ba-text">レシピ通りのみ。<br>応用は<br>ゼロだった</p>
+          </div>
+          <div class="ba-arr">→</div>
+          <div class="ba-box ba-after">
+            <span class="ba-label">AFTER</span>
+            <p class="ba-text">チキン・マトン・<br>魚、何でも<br>自由に応用！</p>
+          </div>
+        </div>
+        <p class="t-body">
+          ブレンドの法則がわかったので、チキン、マトン、魚、何でも応用できるようになりました。冷蔵庫を見てカレーを組み立てられるのが楽しくて仕方ないです！
+        </p>
+        <div class="t-author">
+          <!-- ★ 要差し替え: 受講生写真 -->
+          <div class="t-avatar">👩</div>
+          <div>
+            <div class="t-name">M.Y.さん</div>
+            <div class="t-info">40代女性 ／ 主婦</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ⑧ INSTRUCTOR — 講師プロフィール
+============================================================ -->
+<section class="instructor">
+  <div class="inner">
+    <span class="sec-tag">講師紹介</span>
+    <h2 class="sec-title">担当講師のご紹介</h2>
+
+    <div class="inst-card reveal">
+      <div class="inst-photo">
+        <img src="https://picsum.photos/seed/person42/640/480" alt="田中颯太">
+      </div>
+      <div class="inst-body">
+        <h3 class="inst-name">田中 颯太（たなか そうた）</h3>
+        <p class="inst-role">スパイスカレー研究家 ／ 料理教室「香と旨み」主宰</p>
+        <p class="inst-bio">
+          南インド料理に魅了されたことをきっかけにスパイスの世界へ。大阪の料理学校を卒業後、インド（ケーララ州）・スリランカ・タイを計4年かけて巡り、現地の料理人から直接スパイスブレンドの技術を習得。帰国後は「感覚ではなく理論でスパイスを教える」をコンセプトに料理教室を主宰。「スパイスは怖くない、論理的なものだ」という信念のもと、初心者でも確実に上達できるカリキュラムを設計し続けている。
+        </p>
+        <ul class="inst-list">
+          <li>スパイスカレー歴15年・2,000杯以上を研究・試作</li>
+          <li>インド（ケーララ州）・スリランカでのスパイス現地研修経験あり</li>
+          <li>延べ900名以上に料理指導の実績</li>
+          <li>『dancyu』掲載・NHK文化センター登壇実績あり</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ⑨ FAQ — よくある質問
+============================================================ -->
+<section class="faq">
+  <div class="inner">
+    <span class="sec-tag">よくある質問</span>
+    <h2 class="sec-title">よくある<span class="accent">ご質問</span></h2>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-q">
+          本当に初心者ですが、ついていけますか？
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            むしろ初心者の方こそ最適です！変な癖がついていない分、「理論」を素直に吸収できます。動画はすべて初心者向けの言葉で丁寧に解説していますので、ご安心ください。
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          特別な道具や、手に入りにくいスパイスは必要ですか？
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            不要です。最初は家庭にある基本的な調理器具と、スーパーで購入できる3〜5種類のスパイスだけで始められます。高価な器具や希少なスパイスは一切必要ありません。
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          LINE登録したら、無理な勧誘はありますか？
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            一切ありません。しつこい勧誘・DM送付は行っておりません。また、登録後はいつでも・理由なしにブロックが可能です。気軽にご登録いただけますと幸いです。
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          スマートフォンだけで学習できますか？
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            はい、スマートフォン1台で全ての学習コンテンツにアクセスできます。パソコン・タブレットでも利用可能です。特別なアプリのインストールも不要です。
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ⑩ FINAL CTA + FOOTER
+============================================================ -->
+<section class="final-cta">
+  <div class="inner">
+    <p class="final-pre">〜 最後に 〜</p>
+    <h2 class="final-h2">
+      もう、レシピに<br>
+      <span class="accent">縛られるのをやめよう。</span>
+    </h2>
+    <p class="final-sub">
+      「理論」さえわかれば、冷蔵庫を開けた瞬間から<br>
+      あなた自身のカレーが生まれ始めます。<br>
+      まずは無料登録から、その一歩を。
+    </p>
+
+    <div class="final-gift-box">
+      <h4>🎁 無料登録特典（期間限定）</h4>
+      <ul>
+        <li>基本の3大スパイス活用帳（PDF）</li>
+        <li>「味の立体感」を作るロジック解説動画（15分）</li>
+      </ul>
+    </div>
+
+    <a href="LINE_REGISTRATION_URL_HERE" class="btn-line" style="display:inline-block;">
+      🟢 無料でLINE登録して特典を受け取る
+      <span class="btn-note">登録無料 ｜ いつでもブロックOK ｜ 勧誘なし</span>
+    </a>
+
+    <p class="final-note">
+      ※特典は予告なく終了する場合があります<br>
+      ※LINEアプリが必要です（無料）
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-links">
+    <a href="tokushoho.html">特定商取引法に基づく表記</a>
+    <a href="privacy.html">プライバシーポリシー</a>
+  </div>
+  <p>© 2025 田中颯太（スパイスカレー専門オンラインスクール） All Rights Reserved.</p>
+  <p style="margin-top:8px; font-size:10px;">
+    ※当サイトはLINE株式会社とは関係ありません。<br>
+    掲載されているモニター・受講生の声は個人の感想です。効果には個人差があります。
+  </p>
+</footer>
+
+<!-- ============================================================
+     JavaScript
+============================================================ -->
+<script>
+  // --- FAQ Accordion ---
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // --- Scroll reveal ---
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        revealObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  // --- CTA click tracking ---
+  document.querySelectorAll('a[href="LINE_REGISTRATION_URL_HERE"]').forEach((btn, i) => {
+    btn.addEventListener('click', () => {
+      const positions = ['sticky', 'hero', 'mid_page', 'bonus', 'final'];
+      const pos = positions[i] || 'unknown';
+
+      // GA4
+      if (typeof gtag !== 'undefined') {
+        gtag('event', 'cta_click', {
+          event_category: 'CTA',
+          event_label: 'LINE Registration',
+          cta_position: pos
+        });
+      }
+      // Meta Pixel
+      if (typeof fbq !== 'undefined') {
+        fbq('track', 'Lead', { content_name: 'LINE Registration', content_category: pos });
+      }
+      // Google Ads
+      if (typeof gtag !== 'undefined') {
+        gtag('event', 'conversion', { send_to: 'AW-XXXXXXXXXX/YYYYYY' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
